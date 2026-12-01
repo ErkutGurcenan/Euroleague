@@ -21,7 +21,7 @@ missed the previous game) were tested and left out: in the walk-forward
 backtest they made predictions worse, or helped in only 2 of 9 seasons.
 
 Backtest (each season predicted by a model trained only on earlier ones,
-2017-18 to 2026-27): 66.4% of winners and log loss 0.612, against 62.2% for
+2018-19 to 2026-27): 66.1% of winners and log loss 0.613, against 61.9% for
 "the home team always wins"; well calibrated (games called at 70%+ were won
 by the favourite 77% of the time); margin off by 9.2 points on average
 against 10.0 for a constant home margin.
