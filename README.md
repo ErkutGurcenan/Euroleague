@@ -25,11 +25,12 @@ Postgres-compatible for production.
 # 1. Ingest data (creates db/euroleague.db)
 cd pipeline
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-.venv/bin/python -m euroleague_pipeline.ingest --season E2025
-.venv/bin/python -m euroleague_pipeline.ingest_details --season E2025
+.venv/bin/python -m euroleague_pipeline.ingest --season E2026   # 2026-27
+.venv/bin/python -m euroleague_pipeline.ingest_details --season E2026
 # Season awards are editorial (no API endpoint): data/awards.json -> database
 .venv/bin/python -m euroleague_pipeline.seed_awards
-# Keep the current season fresh (run nightly from cron; also re-applies awards):
+# Keep the current season fresh and rebuild ratings, season simulations and
+# predictions (run nightly from cron; also re-applies awards):
 ./refresh.sh
 # Polymarket prices and paper trades (cron every 15 minutes, at :13 :28 :43 :58):
 .venv/bin/python -m euroleague_pipeline.market
