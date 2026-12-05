@@ -875,23 +875,7 @@ export type PredictionsOverview = {
   record: Score;
   eloRecord: Score;
   trend: TrendPoint[];
-  recent: Prediction[];
-  challenger: {
-    provider: string;
-    games: number;
-    ours: Score;
-    ai: Score;
-    recent: Prediction[];
-    upcomingCalls: number;
-  };
   market: {
-    source: string;
-    games: number;
-    ours: Score;
-    ai: Score;
-    market: Score;
-    disagree: { ours: { games: number; right: number }; ai: { games: number; right: number } };
-    upcomingPriced: number;
     paper: {
       shares: number;
       strategies: StrategySummary[];
@@ -911,7 +895,6 @@ export type PredictionsOverview = {
     model: Score;
     elo: Score;
     homeAlways: Score;
-    favourites70: Score;
     seasons: (Score & { season: string; seasonLabel: string })[];
     calibration: { from: number; to: number; games: number; predicted: number; actual: number }[];
   };
