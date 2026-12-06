@@ -21,3 +21,6 @@ db/data_version
 .vscode/
 .idea/
 .DS_Store
+
+# Claude Code: local settings, screenshots, worktrees
+.claude/
