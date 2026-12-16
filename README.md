@@ -1,4 +1,4 @@
-# Euroleague Stats
+# Eurostepper
 
 A Euroleague basketball web application: standings, live scores, box scores, shot
 charts, team & player stats and rosters, plus derived analytics (power ratings,
