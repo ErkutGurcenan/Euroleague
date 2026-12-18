@@ -10,14 +10,14 @@ lineups, player impact) and game predictions graded against Polymarket.
 pipeline/   Python ingestion jobs: Euroleague API -> database
 api/        FastAPI backend serving the database to the frontend
 web/        Next.js (TypeScript + Tailwind) frontend
-db/         Schema notes, API notes, local SQLite database (dev)
+db/         API notes and the SQLite database
 ```
 
 Data source: the official Euroleague API at `api-live.euroleague.net`
 (see [db/API_NOTES.md](db/API_NOTES.md)).
 
-Local development uses SQLite; the schema is written with SQLAlchemy and is
-Postgres-compatible for production.
+Both development and the live site use SQLite (one file, `db/euroleague.db`).
+The schema is written with SQLAlchemy to stay Postgres-compatible.
 
 ## Quick start
 
