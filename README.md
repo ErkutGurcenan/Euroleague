@@ -30,7 +30,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 # Season awards are editorial (no API endpoint): data/awards.json -> database
 .venv/bin/python -m euroleague_pipeline.seed_awards
 # Keep the current season fresh and rebuild ratings, season simulations and
-# predictions (run nightly from cron; also re-applies awards):
+# predictions (cron nightly at 00:30 UK time; also re-applies awards):
 ./refresh.sh
 # Polymarket prices and paper trades (cron every 15 minutes, at :13 :28 :43 :58):
 .venv/bin/python -m euroleague_pipeline.market
@@ -48,7 +48,7 @@ cd ../api
 # 3. Run the frontend (http://localhost:3000)
 cd ../web
 npm install && npm run dev   # development, hot reload
-./serve.sh                   # production: build + (re)start on :3000
+./serve.sh                   # production: type check, build, (re)start on :3000
 ```
 
 ## Backups
